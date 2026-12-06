@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>emine</title>
+  <style>
+    :root {
+      --bg: #231610;
+      --card: #311f17;
+      --text: #f6efe9;
+      --muted: #cbb9ad;
+      --accent: #e09f7d;
+      --border: #472e22;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(165deg, #1b100b 0%, #261711 55%, #301d15 100%);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 18px 48px;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 1.7rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+
+    section {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 0.96rem;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 0.95rem;
+    }
+
+    li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .detail {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>emine</h1>
+      <p>Kişisel alan — notlar, favoriler ve sevdiğim şeyler</p>
+    </header>
+
+    <section id="ben-kimim">
+      <h2>Ben Kimim</h2>
+      <p>
+        Buraya kendinle ilgili kısa ve seni anlatan birkaç cümle yazabilirsin.
+      </p>
+    </section>
+
+    <section id="dizi-ve-filmler">
+      <h2>Dizi ve Filmler</h2>
+      <ul>
+        <li>Dexter</li>
+        <li>Game of Thrones</li>
+        <li>Breaking Bad</li>
+        <li>Lost</li>
+        <li>Chernobyl</li>
+        <li>True Detective</li>
+        <li>Narcos</li>
+        <li>The Sopranos</li>
+        <li>Bullet Train</li>
+        <li>Goodfellas</li>
+        <li>Blue Velvet</li>
+        <li>Me Before You</li>
+        <li>How to Lose a Guy in 10 Days</li>
+        <li>Adrift</li>
+        <li>A Knight of the Seven Kingdoms</li>
+        <li>Gibi</li>
+        <li>Succession</li>
+      </ul>
+    </section>
+
+    <section id="sarki">
+      <h2>Şarkı</h2>
+      <ul>
+        <li>Mad About You <span class="detail">— Hooverphonic</span></li>
+        <li>Keep Looking <span class="detail">— Sade</span></li>
+        <li>Jezebel <span class="detail">— Sade</span></li>
+        <li>The World We Knew (Over and Over) <span class="detail">— Frank Sinatra</span></li>
+        <li>Skin <span class="detail">— Sade</span></li>
+        <li>the cure <span class="detail">— Olivia Rodrigo</span></li>
+        <li>Synergy <span class="detail">— Tash Sultana</span></li>
+        <li>Notion <span class="detail">— Tash Sultana</span></li>
+      </ul>
+    </section>
+
+    <section id="bitki">
+      <h2>Bitki</h2>
+      <ul>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
